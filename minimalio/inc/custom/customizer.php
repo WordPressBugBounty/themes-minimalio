@@ -2135,9 +2135,15 @@ class Minimalio_Customizer {
 						'minimalio_theme_slug_sanitize_select',
 					'choices'           => [
 						'1-1'  => esc_html__( '1/1', 'minimalio' ),
+						'3-2'  => esc_html__( '3/2', 'minimalio' ),
 						'4-3'  => esc_html__( '4/3', 'minimalio' ),
+						'5-4'  => esc_html__( '5/4', 'minimalio' ),
+						'7-5'  => esc_html__( '7/5', 'minimalio' ),
 						'16-9' => esc_html__( '16/9', 'minimalio' ),
+						'2-3'  => esc_html__( '2/3', 'minimalio' ),
 						'3-4'  => esc_html__( '3/4', 'minimalio' ),
+						'4-5'  => esc_html__( '4/5', 'minimalio' ),
+						'5-7'  => esc_html__( '5/7', 'minimalio' ),
 						'9-16' => esc_html__( '9/16', 'minimalio' ),
 					],
 				]

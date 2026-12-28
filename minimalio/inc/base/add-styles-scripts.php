@@ -39,11 +39,6 @@ if ( ! function_exists( 'minimalio_scripts' ) ) {
 		 */
 		wp_enqueue_script( 'minimalio_theme', $directory . '/assets/dist/js/minimalio-theme.min.js', false, $ver, true );
 
-		/**
-		 * Load conditional video scripts
-		 */
-		require_once get_template_directory() . '/inc/base/conditional-video-scripts.php';
-
 		if ( is_singular() && comments_open() && get_option( 'minimalio_thread_comments' ) ) {
 			wp_enqueue_script( 'comment-reply' );
 		}

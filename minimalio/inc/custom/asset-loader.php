@@ -107,10 +107,23 @@ class minimalio__Loader {
 
 		/* Get all the files within our templates folder */
 		$dir   = get_template_directory() . '/templates/pages/';
-		$files = scandir( $dir );
+		$files = is_dir( $dir ) ? scandir( $dir ) : false;
+
+		if ( ! is_array( $files ) ) {
+			$files = [];
+		}
 
 		/* Loop over template files */
 		foreach ( $files as $file ) {
+			/*
+			 * Only read files: scandir() also returns the '.' and '..'
+			 * directory entries, and reading those fails with "Permission
+			 * denied" warnings on Windows installs (LocalWP, XAMPP).
+			 */
+			if ( ! is_file( $dir . $file ) ) {
+				continue;
+			}
+
 			/* Get the headers from the file */
 			$headers = get_file_data( $dir . $file, [ 'Template Name' => 'Template Name' ] );
 

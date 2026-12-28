@@ -237,7 +237,15 @@ jQuery(document).ready(function ($) {
                             return;
                         }
 
-                        const vimeoId = vimeoDiv.dataset.vimeo;
+                        let vimeoId = vimeoDiv.dataset.vimeo;
+
+                        // Normalize to a full vimeo.com URL. Vimeo Player.js's internal
+                        // oEmbed request duplicates the "url" query param when given a bare
+                        // numeric ID or partial URL, which makes vimeo.com/api/oembed.json
+                        // 404 and the player silently fail to render.
+                        if (vimeoId && ! /vimeo\.com/i.test(vimeoId)) {
+                            vimeoId = 'https://vimeo.com/' + vimeoId.replace(/^\/+/, '');
+                        }
 
                         // Generate unique ID for this player if it doesn't have one
                         if (!vimeoDiv.id) {

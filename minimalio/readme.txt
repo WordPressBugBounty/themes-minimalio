@@ -45,6 +45,10 @@ The premium version which is activated by purchasing and activating the Minimali
 
 == Changelog ==
 
+
+= 1.4.48 =
+* Minor bug fixes - loading php files on Windows/local. New aspect-ratios for the blog post-cards.
+
 = 1.4.47 =
 * Minor bug fixes - loading on scroll, sidebar, mobile menu 
 

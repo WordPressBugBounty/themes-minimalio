@@ -16,7 +16,7 @@
 						echo wp_get_attachment_image( $minimalio_hover_image, 'full', '', [ 'class' => 'hover-image' ] );}
 
 					if ( isset( $minimalio_hover ) && ! empty( $minimalio_hover_video ) && $minimalio_hover === 'hover-video' ) {
-						echo '<video class="portfolio-hover-video" loop muted preload="none"><source src="' . wp_get_attachment_url( $minimalio_hover_video ) . '" type="video/mp4"></video>';
+						echo '<video class="portfolio-hover-video" loop muted preload="none"><source src="' . esc_url( wp_get_attachment_url( $minimalio_hover_video ) ) . '" type="video/mp4"></video>';
 					}
 					?>
 					<div class="absolute top-0 bottom-0 left-0 right-0 z-10 transition-opacity duration-300 bg-black opacity-0 post-card__overlay"></div>
@@ -75,7 +75,7 @@
 						echo wp_get_attachment_image( $minimalio_hover_image, 'full', '', [ 'class' => 'hover-image' ] );}
 
 					if ( isset( $minimalio_hover ) && ! empty( $minimalio_hover_video ) && $minimalio_hover === 'hover-video' ) {
-						echo '<video class="portfolio-hover-video" loop muted preload="none"><source src="' . wp_get_attachment_url( $minimalio_hover_video ) . '" type="video/mp4"></video>';
+						echo '<video class="portfolio-hover-video" loop muted preload="none"><source src="' . esc_url( wp_get_attachment_url( $minimalio_hover_video ) ) . '" type="video/mp4"></video>';
 					}
 					?>
 					<div class="absolute top-0 bottom-0 left-0 right-0 z-10 transition-opacity duration-300 bg-black opacity-0 post-card__overlay"></div>
@@ -139,7 +139,7 @@
 					echo wp_get_attachment_image( $minimalio_hover_image, 'full', '', [ 'class' => 'hover-image' ] );}
 
 				if ( isset( $minimalio_hover ) && ! empty( $minimalio_hover_video ) && $minimalio_hover === 'hover-video' ) {
-					echo '<video class="portfolio-hover-video" loop muted preload="none"><source src="' . wp_get_attachment_url( $minimalio_hover_video ) . '" type="video/mp4"></video>';
+					echo '<video class="portfolio-hover-video" loop muted preload="none"><source src="' . esc_url( wp_get_attachment_url( $minimalio_hover_video ) ) . '" type="video/mp4"></video>';
 				}
 				?>
 

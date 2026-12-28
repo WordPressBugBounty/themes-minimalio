@@ -6,7 +6,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-09 10:32+0000\n"
+"POT-Creation-Date: 2026-12-28 12:01+0000\n"
 "X-Poedit-Basepath: ..\n"
 "X-Poedit-KeywordsList: __;_e;_ex:1,2c;_n:1,2;_n_noop:1,2;_nx:1,2,4c;_nx_noop:1,2,3c;_x:1,2c;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c\n"
 "X-Poedit-SearchPath-0: .\n"
@@ -415,11 +415,11 @@ msgstr ""
 msgid "Enable Page Title"
 msgstr ""
 
-#: inc/custom/customizer.php:437, inc/custom/customizer.php:1081, inc/custom/customizer.php:1377, inc/custom/customizer.php:1622, inc/custom/customizer.php:1645, inc/custom/customizer.php:1665, inc/custom/customizer.php:1993, inc/custom/customizer.php:2251, inc/custom/customizer.php:2272, inc/custom/customizer.php:2345, inc/custom/customizer.php:2366, inc/custom/customizer.php:2387, inc/custom/customizer.php:2409, inc/custom/customizer.php:2432, inc/custom/customizer.php:2537
+#: inc/custom/customizer.php:437, inc/custom/customizer.php:1081, inc/custom/customizer.php:1377, inc/custom/customizer.php:1622, inc/custom/customizer.php:1645, inc/custom/customizer.php:1665, inc/custom/customizer.php:1993, inc/custom/customizer.php:2257, inc/custom/customizer.php:2278, inc/custom/customizer.php:2351, inc/custom/customizer.php:2372, inc/custom/customizer.php:2393, inc/custom/customizer.php:2415, inc/custom/customizer.php:2438, inc/custom/customizer.php:2543
 msgid "Yes"
 msgstr ""
 
-#: inc/custom/customizer.php:438, inc/custom/customizer.php:1082, inc/custom/customizer.php:1103, inc/custom/customizer.php:1378, inc/custom/customizer.php:1623, inc/custom/customizer.php:1646, inc/custom/customizer.php:1666, inc/custom/customizer.php:1994, inc/custom/customizer.php:2034, inc/custom/customizer.php:2252, inc/custom/customizer.php:2273, inc/custom/customizer.php:2346, inc/custom/customizer.php:2367, inc/custom/customizer.php:2388, inc/custom/customizer.php:2410, inc/custom/customizer.php:2433, inc/custom/customizer.php:2538
+#: inc/custom/customizer.php:438, inc/custom/customizer.php:1082, inc/custom/customizer.php:1103, inc/custom/customizer.php:1378, inc/custom/customizer.php:1623, inc/custom/customizer.php:1646, inc/custom/customizer.php:1666, inc/custom/customizer.php:1994, inc/custom/customizer.php:2034, inc/custom/customizer.php:2258, inc/custom/customizer.php:2279, inc/custom/customizer.php:2352, inc/custom/customizer.php:2373, inc/custom/customizer.php:2394, inc/custom/customizer.php:2416, inc/custom/customizer.php:2439, inc/custom/customizer.php:2544
 msgid "No"
 msgstr ""
 
@@ -431,27 +431,27 @@ msgstr ""
 msgid "Applies to page titles and all archive page titles. Only changes the size, the html tag stays H1 for SEO and accessibility reasons."
 msgstr ""
 
-#: inc/custom/customizer.php:463, inc/custom/customizer.php:2318, inc/custom/customizer.php:2494
+#: inc/custom/customizer.php:463, inc/custom/customizer.php:2324, inc/custom/customizer.php:2500
 msgid "h1"
 msgstr ""
 
-#: inc/custom/customizer.php:464, inc/custom/customizer.php:2319, inc/custom/customizer.php:2495
+#: inc/custom/customizer.php:464, inc/custom/customizer.php:2325, inc/custom/customizer.php:2501
 msgid "h2"
 msgstr ""
 
-#: inc/custom/customizer.php:465, inc/custom/customizer.php:2320, inc/custom/customizer.php:2496
+#: inc/custom/customizer.php:465, inc/custom/customizer.php:2326, inc/custom/customizer.php:2502
 msgid "h3"
 msgstr ""
 
-#: inc/custom/customizer.php:466, inc/custom/customizer.php:2321, inc/custom/customizer.php:2497
+#: inc/custom/customizer.php:466, inc/custom/customizer.php:2327, inc/custom/customizer.php:2503
 msgid "h4"
 msgstr ""
 
-#: inc/custom/customizer.php:467, inc/custom/customizer.php:2322, inc/custom/customizer.php:2498
+#: inc/custom/customizer.php:467, inc/custom/customizer.php:2328, inc/custom/customizer.php:2504
 msgid "h5"
 msgstr ""
 
-#: inc/custom/customizer.php:468, inc/custom/customizer.php:2323, inc/custom/customizer.php:2499
+#: inc/custom/customizer.php:468, inc/custom/customizer.php:2329, inc/custom/customizer.php:2505
 msgid "h6"
 msgstr ""
 
@@ -459,15 +459,15 @@ msgstr ""
 msgid "Title Position (Pages, Archives)"
 msgstr ""
 
-#: inc/custom/customizer.php:489, inc/custom/customizer.php:1028, inc/custom/customizer.php:2295, inc/custom/customizer.php:2471
+#: inc/custom/customizer.php:489, inc/custom/customizer.php:1028, inc/custom/customizer.php:2301, inc/custom/customizer.php:2477
 msgid "Left"
 msgstr ""
 
-#: inc/custom/customizer.php:490, inc/custom/customizer.php:1029, inc/custom/customizer.php:1063, inc/custom/customizer.php:2296, inc/custom/customizer.php:2472
+#: inc/custom/customizer.php:490, inc/custom/customizer.php:1029, inc/custom/customizer.php:1063, inc/custom/customizer.php:2302, inc/custom/customizer.php:2478
 msgid "Center"
 msgstr ""
 
-#: inc/custom/customizer.php:491, inc/custom/customizer.php:1062, inc/custom/customizer.php:2297, inc/custom/customizer.php:2473
+#: inc/custom/customizer.php:491, inc/custom/customizer.php:1062, inc/custom/customizer.php:2303, inc/custom/customizer.php:2479
 msgid "Right"
 msgstr ""
 
@@ -479,19 +479,19 @@ msgstr ""
 msgid "The sidebar that will be displayed on all pages"
 msgstr ""
 
-#: inc/custom/customizer.php:513, inc/custom/customizer.php:1964, inc/custom/customizer.php:2225
+#: inc/custom/customizer.php:513, inc/custom/customizer.php:1964, inc/custom/customizer.php:2231
 msgid "Right sidebar"
 msgstr ""
 
-#: inc/custom/customizer.php:514, inc/custom/customizer.php:1965, inc/custom/customizer.php:2226
+#: inc/custom/customizer.php:514, inc/custom/customizer.php:1965, inc/custom/customizer.php:2232
 msgid "Left sidebar"
 msgstr ""
 
-#: inc/custom/customizer.php:515, inc/custom/customizer.php:1966, inc/custom/customizer.php:2227
+#: inc/custom/customizer.php:515, inc/custom/customizer.php:1966, inc/custom/customizer.php:2233
 msgid "Left & Right sidebars"
 msgstr ""
 
-#: inc/custom/customizer.php:519, inc/custom/customizer.php:1970, inc/custom/customizer.php:2231
+#: inc/custom/customizer.php:519, inc/custom/customizer.php:1970, inc/custom/customizer.php:2237
 msgid "No sidebar"
 msgstr ""
 
@@ -876,162 +876,186 @@ msgid "1/1"
 msgstr ""
 
 #: inc/custom/customizer.php:2138
-msgid "4/3"
+msgid "3/2"
 msgstr ""
 
 #: inc/custom/customizer.php:2139
-msgid "16/9"
+msgid "4/3"
 msgstr ""
 
 #: inc/custom/customizer.php:2140
-msgid "3/4"
+msgid "5/4"
 msgstr ""
 
 #: inc/custom/customizer.php:2141
+msgid "7/5"
+msgstr ""
+
+#: inc/custom/customizer.php:2142
+msgid "16/9"
+msgstr ""
+
+#: inc/custom/customizer.php:2143
+msgid "2/3"
+msgstr ""
+
+#: inc/custom/customizer.php:2144
+msgid "3/4"
+msgstr ""
+
+#: inc/custom/customizer.php:2145
+msgid "4/5"
+msgstr ""
+
+#: inc/custom/customizer.php:2146
+msgid "5/7"
+msgstr ""
+
+#: inc/custom/customizer.php:2147
 msgid "9/16"
 msgstr ""
 
-#: inc/custom/customizer.php:2152
+#: inc/custom/customizer.php:2158
 msgid "Blog Card Gap"
 msgstr ""
 
-#: inc/custom/customizer.php:2160
+#: inc/custom/customizer.php:2166
 msgid "No gap"
 msgstr ""
 
-#: inc/custom/customizer.php:2161
+#: inc/custom/customizer.php:2167
 msgid "Small gap"
 msgstr ""
 
-#: inc/custom/customizer.php:2162
+#: inc/custom/customizer.php:2168
 msgid "Big gap"
 msgstr ""
 
-#: inc/custom/customizer.php:2163
+#: inc/custom/customizer.php:2169
 msgid "Very big gap"
 msgstr ""
 
-#: inc/custom/customizer.php:2164
+#: inc/custom/customizer.php:2170
 msgid "Huge gap"
 msgstr ""
 
-#: inc/custom/customizer.php:2175
+#: inc/custom/customizer.php:2181
 msgid "Read More Button Label"
 msgstr ""
 
-#: inc/custom/customizer.php:2192
+#: inc/custom/customizer.php:2198
 msgid "Blog Hover Color"
 msgstr ""
 
-#: inc/custom/customizer.php:2214
+#: inc/custom/customizer.php:2220
 msgid "Single Post Sidebar Positioning"
 msgstr ""
 
-#: inc/custom/customizer.php:2242
+#: inc/custom/customizer.php:2248
 msgid "Enable Single Post Thumbnail Image"
 msgstr ""
 
-#: inc/custom/customizer.php:2263
+#: inc/custom/customizer.php:2269
 msgid "Enable Single Post Title"
 msgstr ""
 
-#: inc/custom/customizer.php:2285
+#: inc/custom/customizer.php:2291
 msgid "Title Position"
 msgstr ""
 
-#: inc/custom/customizer.php:2308
+#: inc/custom/customizer.php:2314
 msgid "Title Size"
 msgstr ""
 
-#: inc/custom/customizer.php:2334
+#: inc/custom/customizer.php:2340
 msgid "Enable Single Post Meta"
 msgstr ""
 
-#: inc/custom/customizer.php:2357
+#: inc/custom/customizer.php:2363
 msgid "Enable Single Post Share Buttons"
 msgstr ""
 
-#: inc/custom/customizer.php:2378
+#: inc/custom/customizer.php:2384
 msgid "Enable Single Post Author"
 msgstr ""
 
-#: inc/custom/customizer.php:2399
+#: inc/custom/customizer.php:2405
 msgid "Enable Single Post Latest Posts"
 msgstr ""
 
-#: inc/custom/customizer.php:2421
+#: inc/custom/customizer.php:2427
 msgid "Latest Posts Title"
 msgstr ""
 
-#: inc/custom/customizer.php:2445
+#: inc/custom/customizer.php:2451
 msgid "Latest Posts Title Label"
 msgstr ""
 
-#: inc/custom/customizer.php:2461
+#: inc/custom/customizer.php:2467
 msgid "Latest Posts Title Position"
 msgstr ""
 
-#: inc/custom/customizer.php:2484
+#: inc/custom/customizer.php:2490
 msgid "Latest Posts Title Size"
 msgstr ""
 
-#: inc/custom/customizer.php:2510
+#: inc/custom/customizer.php:2516
 msgid "Latest Posts Number"
 msgstr ""
 
-#: inc/custom/customizer.php:2526
+#: inc/custom/customizer.php:2532
 msgid "Enable Single Post Navigation"
 msgstr ""
 
-#: inc/custom/customizer.php:2546
+#: inc/custom/customizer.php:2552
 msgid "Portfolio Settings"
 msgstr ""
 
-#: inc/custom/customizer.php:2570
+#: inc/custom/customizer.php:2576
 msgid "Portfolio settings only available with premium plugin"
 msgstr ""
 
-#: inc/custom/customizer.php:2579, inc/custom/customizer.php:2622, inc/custom/customizer.php:2669, inc/custom/customizer.php:2716
+#: inc/custom/customizer.php:2585, inc/custom/customizer.php:2628, inc/custom/customizer.php:2675, inc/custom/customizer.php:2722
 msgid "Go Premium >>>"
 msgstr ""
 
-#: inc/custom/customizer.php:2583
+#: inc/custom/customizer.php:2589
 msgid "minimalio-portfolio-customizer.jpg"
 msgstr ""
 
-#: inc/custom/customizer.php:2596
+#: inc/custom/customizer.php:2602
 msgid "Mobile Menu"
 msgstr ""
 
-#: inc/custom/customizer.php:2615
+#: inc/custom/customizer.php:2621
 msgid "Mobile menu settings only available with premium plugin"
 msgstr ""
 
-#: inc/custom/customizer.php:2627
+#: inc/custom/customizer.php:2633
 msgid "minimalio-mobile-customizer.jpg"
 msgstr ""
 
-#: inc/custom/customizer.php:2641
+#: inc/custom/customizer.php:2647
 msgid "Social Media"
 msgstr ""
 
-#: inc/custom/customizer.php:2662
+#: inc/custom/customizer.php:2668
 msgid "Social media settings only available with premium plugin"
 msgstr ""
 
-#: inc/custom/customizer.php:2674
+#: inc/custom/customizer.php:2680
 msgid "minimalio-social-customizer.jpg"
 msgstr ""
 
-#: inc/custom/customizer.php:2687
+#: inc/custom/customizer.php:2693
 msgid "Ligtbox"
 msgstr ""
 
-#: inc/custom/customizer.php:2709
+#: inc/custom/customizer.php:2715
 msgid "Ligtbox settings only available with premium plugin"
 msgstr ""
 
-#: inc/custom/customizer.php:2721
+#: inc/custom/customizer.php:2727
 msgid "minimalio-lightbox-customizer.jpg"
 msgstr ""
 
@@ -1395,18 +1419,18 @@ msgstr ""
 msgid "Minimalio Admin Page"
 msgstr ""
 
-#: templates/blocks/posts/posts.php:169, templates/blocks/posts-ajax/posts-ajax.php:20
+#: templates/blocks/posts/posts.php:175, templates/blocks/posts-ajax/posts-ajax.php:20
 msgid "All"
 msgstr ""
 
-#: templates/blocks/posts/posts.php:300
+#: templates/blocks/posts/posts.php:306
 msgid "No posts found, please try a different search combination."
 msgstr ""
 
-#: templates/blocks/posts/posts.php:310
+#: templates/blocks/posts/posts.php:316
 msgid "Previous Page"
 msgstr ""
 
-#: templates/blocks/posts/posts.php:311
+#: templates/blocks/posts/posts.php:317
 msgid "Next Page"
 msgstr ""

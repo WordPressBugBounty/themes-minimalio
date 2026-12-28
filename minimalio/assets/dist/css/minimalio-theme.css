@@ -3190,17 +3190,41 @@ POST CARDS GENERALLY
 .posts:not(.masonry) .aspect-ratio-1-1 .post-card__image {
   aspect-ratio: 1/1;
 }
+.posts-ajax:not(.masonry) .aspect-ratio-3-2 .post-card__image,
+.posts:not(.masonry) .aspect-ratio-3-2 .post-card__image {
+  aspect-ratio: 3/2;
+}
 .posts-ajax:not(.masonry) .aspect-ratio-4-3 .post-card__image,
 .posts:not(.masonry) .aspect-ratio-4-3 .post-card__image {
   aspect-ratio: 4/3;
+}
+.posts-ajax:not(.masonry) .aspect-ratio-5-4 .post-card__image,
+.posts:not(.masonry) .aspect-ratio-5-4 .post-card__image {
+  aspect-ratio: 5/4;
+}
+.posts-ajax:not(.masonry) .aspect-ratio-7-5 .post-card__image,
+.posts:not(.masonry) .aspect-ratio-7-5 .post-card__image {
+  aspect-ratio: 7/5;
 }
 .posts-ajax:not(.masonry) .aspect-ratio-16-9 .post-card__image,
 .posts:not(.masonry) .aspect-ratio-16-9 .post-card__image {
   aspect-ratio: 16/9;
 }
+.posts-ajax:not(.masonry) .aspect-ratio-2-3 .post-card__image,
+.posts:not(.masonry) .aspect-ratio-2-3 .post-card__image {
+  aspect-ratio: 2/3;
+}
 .posts-ajax:not(.masonry) .aspect-ratio-3-4 .post-card__image,
 .posts:not(.masonry) .aspect-ratio-3-4 .post-card__image {
   aspect-ratio: 3/4;
+}
+.posts-ajax:not(.masonry) .aspect-ratio-4-5 .post-card__image,
+.posts:not(.masonry) .aspect-ratio-4-5 .post-card__image {
+  aspect-ratio: 4/5;
+}
+.posts-ajax:not(.masonry) .aspect-ratio-5-7 .post-card__image,
+.posts:not(.masonry) .aspect-ratio-5-7 .post-card__image {
+  aspect-ratio: 5/7;
 }
 .posts-ajax:not(.masonry) .aspect-ratio-9-16 .post-card__image,
 .posts:not(.masonry) .aspect-ratio-9-16 .post-card__image {

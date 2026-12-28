@@ -121,15 +121,21 @@ if ($check_tag !== 'all') {
   );
 }
 
+// Category filter from the GET parameter, sanitized once and used below
+$category_param = '';
+if (isset($_GET['category']) && is_string($_GET['category'])) {
+  $category_param = sanitize_text_field(wp_unslash($_GET['category']));
+}
+
 // Handle category filter from GET parameter
-if (isset($_GET['category']) && !empty($_GET['category'])) {
+if ($category_param) {
   // Check if tax_query already exists
   if (isset($args_search['tax_query'])) {
     // Add to existing tax_query
     $args_search['tax_query'][] = array(
       'taxonomy' => $taxonomy_name,
       'field' => 'slug',
-      'terms' => array($_GET['category']),
+      'terms' => array($category_param),
     );
     // Set relationship for multiple taxonomies
     $args_search['tax_query']['relation'] = 'AND';
@@ -139,7 +145,7 @@ if (isset($_GET['category']) && !empty($_GET['category'])) {
       array(
         'taxonomy' => $taxonomy_name,
         'field' => 'slug',
-        'terms' => array($_GET['category']),
+        'terms' => array($category_param),
       ),
     );
   }
@@ -178,10 +184,10 @@ if (!isset($filter) || !$filter) {
 }
 
 
-if (!isset($_GET['category']) || !$_GET['category']) {
+if (!$category_param) {
   $category_selected = 0;
 } else {
-  $category_selected = $_GET['category'];
+  $category_selected = $category_param;
 }
 
 /** Current URL - Remove pagination from current URL */
@@ -205,12 +211,12 @@ if ($search) :
 
         <div class="flex items-center justify-between block m-0 posts__row">
 
-          <form action="<?php echo $clean_url ?>" class="justify-between block w-full posts__form" method="get">
+          <form action="<?php echo esc_url($clean_url); ?>" class="justify-between block w-full posts__form" method="get">
 
             <div class="flex flex-wrap items-center justify-start posts__categories-wrapper gap-x-4 lg:gap-x-8 gap-y-4">
 
               <label role="button" tabindex="0" class="posts__tab<?php if ($category_selected == '0') : ?> checked<?php endif; ?> inline-block bg-transparent h-fit rounded-none">
-                <input type="radio" class="posts__radio<?php if (empty($_GET['category']) && empty($_GET['keywords'])) : ?> checked<?php endif; ?> absolute top-0 right-0 bottom-0 left-0 invisible" name="category" value="" onchange="this.form.submit();" data-search-element />
+                <input type="radio" class="posts__radio<?php if (!$category_param && empty($_GET['keywords'])) : ?> checked<?php endif; ?> absolute top-0 right-0 bottom-0 left-0 invisible" name="category" value="" onchange="this.form.submit();" data-search-element />
                 <span class="posts__tab-label <?php echo esc_attr($class); ?> block">
                   <?php echo $label; ?>
                 </span>
@@ -314,8 +320,8 @@ if ($search) :
               );
 
               // Preserve category parameter in pagination links
-              if (isset($_GET['category']) && !empty($_GET['category'])) {
-                $pagination_args['add_args'] = array('category' => $_GET['category']);
+              if ($category_param) {
+                $pagination_args['add_args'] = array('category' => $category_param);
               }
 
               the_posts_pagination($pagination_args);
